@@ -4,4 +4,5 @@
 
 What feeds the birds, month by month, in New Zealand, Taiwan and Japan.
 
-https://nchurong.github.io/bird-plant-board/
+- 中文（打開是台灣）：https://nchurong.github.io/bird-plant-board/tw/
+- English (opens on New Zealand): https://nchurong.github.io/bird-plant-board/nz/
